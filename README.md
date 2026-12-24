@@ -12,9 +12,9 @@ I completed the Lighthouse Labs Web Development Bootcamp in 2022 and am now stre
 
 | Project | Description | Technologies |
 | --- | --- | --- |
-| [Collaborative Document Editor](https://github.com/lining04111223/Shared_document_editor) | Team project supporting real-time multi-user editing, automatic saving, document sharing, and access permissions. | React, Node.js, Express, Socket.IO, MongoDB |
-| [Interview Scheduler](https://github.com/lining04111223/scheduler) | Appointment scheduling application with booking, editing, cancellation, and automated tests. | React, Node.js, PostgreSQL, Jest, Cypress |
-| [Food Pickup & Ordering](https://github.com/lining04111223/Food-Pick-up-Ordering) | Team project connecting customers and restaurants through online ordering and SMS notifications. | JavaScript, Node.js, Express, PostgreSQL, Twilio |
+| [Collaborative Document Editor](https://github.com/william-li-dev/Shared_document_editor) | Team project supporting real-time multi-user editing, automatic saving, document sharing, and access permissions. | React, Node.js, Express, Socket.IO, MongoDB |
+| [Interview Scheduler](https://github.com/william-li-dev/scheduler) | Appointment scheduling application with booking, editing, cancellation, and automated tests. | React, Node.js, PostgreSQL, Jest, Cypress |
+| [Food Pickup & Ordering](https://github.com/william-li-dev/Food-Pick-up-Ordering) | Team project connecting customers and restaurants through online ordering and SMS notifications. | JavaScript, Node.js, Express, PostgreSQL, Twilio |
 
 ## Technical Skills
 
