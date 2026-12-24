@@ -2,7 +2,7 @@
 
 **Computer Science Student at the University of Ottawa | Web Developer**
 
-Ottawa, Ontario, Canada · **Seeking Summer 2027 Software Development Co-op / Internship opportunities**
+Ottawa, Ontario, Canada · **Seeking Summer 2027 Computer Science / Technology Co-op or Internship opportunities**
 
 I'm a Computer Science student with a background in full-stack web development and prior front-end internship experience. I enjoy building practical applications, solving problems, and writing code that is easy to maintain and test.
 
@@ -27,10 +27,10 @@ I completed the Lighthouse Labs Web Development Bootcamp in 2022 and am now stre
 
 - Python, Java, problem-solving, data structures and algorithms
 - Building reliable web applications and improving software testing skills
-- Preparing for Summer 2027 software development internships
+- Preparing for Summer 2027 technology co-op and internship opportunities
 
 ## Opportunities
 
-I'm interested in front-end, full-stack, and software testing opportunities.
+I'm open to opportunities across computer science and technology, including software development, software testing, data analytics, AI, cybersecurity, and IT systems. I am especially interested in applying my programming and engineering background to practical technical problems.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/william-li-19b77543b/)
