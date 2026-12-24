@@ -33,4 +33,4 @@ I completed the Lighthouse Labs Web Development Bootcamp in 2022 and am now stre
 
 I'm interested in front-end, full-stack, and software testing opportunities.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/ning-li-19b77543b/)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/william-li-19b77543b/)
