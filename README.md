@@ -6,7 +6,7 @@ Ottawa, Ontario, Canada · **Seeking Summer 2027 Software Development Co-op / In
 
 I'm a Computer Science student with a background in full-stack web development and prior front-end internship experience. I enjoy building practical applications, solving problems, and writing code that is easy to maintain and test.
 
-I completed the Lighthouse Labs Web Development Bootcamp in 2022 and am now strengthening my foundations in computer science, Python, data structures, and algorithms.
+I completed the Lighthouse Labs Web Development Bootcamp in 2022 and am now strengthening my foundations in computer science, Python, Java, data structures, and algorithms.
 
 ## Selected Projects
 
@@ -18,19 +18,17 @@ I completed the Lighthouse Labs Web Development Bootcamp in 2022 and am now stre
 
 ## Technical Skills
 
-- **Languages:** Python, JavaScript, TypeScript, SQL, HTML, CSS
+- **Languages:** Python, Java, JavaScript, TypeScript, SQL, HTML, CSS
 - **Front end:** React, Vue.js
 - **Back end & databases:** Node.js, Express, REST APIs, PostgreSQL, MongoDB
 - **Tools & testing:** Git, GitHub, Jest, Cypress, Postman
 
 ## Current Focus
 
-- Python, problem-solving, data structures and algorithms
+- Python, Java, problem-solving, data structures and algorithms
 - Building reliable web applications and improving software testing skills
 - Preparing for Summer 2027 software development internships
 
-## Connect
+## Opportunities
 
 I'm interested in front-end, full-stack, and software testing opportunities.
-
-[LinkedIn](https://linkedin.com/in/ningli0225)
