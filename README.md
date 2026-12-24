@@ -1,4 +1,4 @@
-# Hi, I'm Ning Li (William)
+# Hi, I'm William Li
 
 **Computer Science Student at the University of Ottawa | Web Developer**
 
