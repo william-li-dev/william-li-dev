@@ -16,6 +16,17 @@ I completed the Lighthouse Labs Web Development Bootcamp in 2022 and am now stre
 | [Interview Scheduler](https://github.com/william-li-dev/scheduler) | Appointment scheduling application with booking, editing, cancellation, and automated tests. | React, Node.js, PostgreSQL, Jest, Cypress |
 | [Food Pickup & Ordering](https://github.com/william-li-dev/Food-Pick-up-Ordering) | Team project connecting customers and restaurants through online ordering and SMS notifications. | JavaScript, Node.js, Express, PostgreSQL, Twilio |
 
+## Learning & Practice
+
+| Area | Repository |
+| --- | --- |
+| Java fundamentals | [Java](https://github.com/william-li-dev/java) |
+| JavaScript fundamentals | [JavaScript](https://github.com/william-li-dev/javascript) |
+| TypeScript practice | [TSlearning](https://github.com/william-li-dev/TSlearning) |
+| C programming practice | [C-learning](https://github.com/william-li-dev/C-learning) |
+
+[Browse the organized public repository index](REPOSITORIES.md) for additional experiments, bootcamp materials and historical repositories.
+
 ## Technical Skills
 
 - **Languages:** Python, Java, JavaScript, TypeScript, SQL, HTML, CSS
